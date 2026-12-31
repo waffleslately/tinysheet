@@ -1,0 +1,11 @@
+run_name,arch,pool_mode,input_pool,distill,prune,prune_ratio,bit_width,raw_params,final_params,val_acc,val_drop_pp,val_agreement_pct,xlsx_bytes_est,weight_cells,formula_cells,float64_exact_safe,elapsed_sec
+cnn_s_c6_10_h0_d1_p0_b8,tiny_cnn,stride,1,True,False,0.0,8,5536,5520,88.9,3.3,93.0,33268,5520,1676,True,50.02
+cnn_s_c8_12_h0_d1_p0_b8,tiny_cnn,stride,1,True,False,0.0,8,6866,6846,89.04,3.16,92.84,39468,6846,2166,True,59.89
+cnn_s_c8_12_h0_d0_p0_b8,tiny_cnn,stride,1,False,False,0.0,8,6866,6846,89.56,2.64,92.44,39559,6846,2166,True,48.17
+cnn_s_c10_14_h0_d1_p25_b8,tiny_cnn,stride,1,True,True,0.25,8,8268,5720,89.78,2.42,93.6,35005,5720,2068,True,72.89
+cnn_s_c12_16_h0_d1_p25_b8,tiny_cnn,stride,1,True,True,0.25,8,9742,6964,89.6,2.6,93.66,39940,6964,2362,True,164.83
+cnn_s_c12_16_h0_d1_p25_b4,tiny_cnn,stride,1,True,True,0.25,4,9742,6964,87.4,4.8,90.4,32702,6964,2362,True,106.56
+cnn_c3_c10_16_h24_d1_p25_b8,tiny_cnn,compact3,1,True,True,0.25,8,5312,3108,65.0,27.2,65.18,26846,3108,2292,True,88.45
+cnn_s_c16_24_h0_d1_p25_b8,tiny_cnn,stride,1,True,True,0.25,8,15450,10912,90.24,1.96,94.04,59452,10912,3244,True,153.54
+mlp_p2_h48_d1_p25_b8,mlp,n/a,2,True,True,0.25,8,9994,7462,86.6,5.6,90.22,34247,7462,46,True,39.21
+mlp_p1_h64_d1_p25_b8,mlp,n/a,1,True,True,0.25,8,50954,38170,89.18,3.02,92.62,147392,38170,58,True,42.82

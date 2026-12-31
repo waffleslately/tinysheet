@@ -1,0 +1,61 @@
+project:
+  name: tinysheet
+  seed: 42
+  deterministic: true
+
+data:
+  root: data
+  val_size: 5000
+  batch_size: 128
+  num_workers: 0
+
+baseline:
+  arch: small_cnn
+  checkpoint: checkpoints/baseline.pt
+  device: cpu
+  epochs: 10
+  lr: 0.001
+  weight_decay: 0.0001
+  channels: [16, 32]
+  hidden_dim: 64
+  dropout: 0.25
+
+compression:
+  student:
+    arch: tiny_cnn  # tiny_cnn or mlp
+    channels: [10, 14]
+    hidden_dim: 0
+    pool_mode: stride
+  distillation:
+    enabled: true
+    temperature: 3.0
+    alpha: 0.7
+    epochs: 12
+    lr: 0.002
+  pruning:
+    enabled: true
+    ratio: 0.25
+    finetune_epochs: 6
+    lr: 0.001
+  quantization:
+    enabled: true
+    bit_width: 8  # 8 or 4
+    qat_epochs: 6
+    lr: 0.0005
+
+workbook:
+  spec_path: checkpoints/student_best.json
+  output_path: dist/tinysheet.xlsx
+  fixed_timestamp: "2026-01-01T00:00:00"
+  num_examples: 3
+
+benchmark:
+  samples: 10000
+  libreoffice_path: auto
+  results_path: artifacts/benchmark_results.json
+
+wandb:
+  enabled: true
+  project: tinysheet
+  entity: null
+  mode: offline

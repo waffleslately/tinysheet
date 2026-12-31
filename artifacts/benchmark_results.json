@@ -1,0 +1,61 @@
+{
+  "xlsx_path": "dist\\tinysheet.xlsx",
+  "xlsx_bytes": 76020,
+  "xlsx_sha256": "6b87db3ac04eb1b8b70ef86faad4cd933c16db1058880ab2f8eabe558f1cc542",
+  "shipped_bytes_note": "Single .xlsx file only; LibreOffice/Excel host application reported separately.",
+  "host_runtime": {
+    "version": "LibreOffice 26.8 (buildid=5c56e20be6e8)",
+    "install_dir": "C:\\Program Files\\LibreOffice",
+    "runtime_bytes": 734368848
+  },
+  "machine": {
+    "os": "Windows-10-10.0.26300-SP0",
+    "machine": "AMD64",
+    "processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "cpu_count": 16,
+    "python": "3.11.16",
+    "torch": "2.5.1+cpu",
+    "cuda_available": false
+  },
+  "model": {
+    "run_name": "cnn_s_c10_14_h0_d1_p25_b8",
+    "arch": "tiny_cnn",
+    "channels": [
+      8,
+      10
+    ],
+    "hidden_dim": 0,
+    "pool_mode": "stride",
+    "bit_width": 8,
+    "num_params": 5720,
+    "formula_cells": 2068,
+    "baseline_num_params": 105962,
+    "baseline_checkpoint_bytes": 430902
+  },
+  "eval": {
+    "dataset": "Fashion-MNIST public test",
+    "n_samples": 10000,
+    "baseline_test_acc_pct": 91.81,
+    "libreoffice_test_acc_pct": 89.2,
+    "python_int_test_acc_pct": 89.2,
+    "accuracy_drop_pp": 2.61,
+    "top1_agreement_vs_baseline_pct": 93.37,
+    "lo_vs_python_class_match": 10000,
+    "lo_vs_python_max_abs_err": 3.552713678800501e-15,
+    "lo_vs_python_max_rel_err": 3.3368642657798273e-16,
+    "formula_error_count": 0,
+    "formula_errors": [],
+    "sheets": [
+      "Draw",
+      "Weights",
+      "Compute",
+      "About"
+    ]
+  },
+  "latency_ms": {
+    "median": 19.3898,
+    "p95": 25.5962,
+    "mean": 20.1728,
+    "wall_total_sec": 256.23
+  }
+}
